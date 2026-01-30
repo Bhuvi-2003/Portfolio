@@ -11,7 +11,8 @@ export const personalInfo = {
   github: "https://github.com/bhawesh0100",
   linkedin: "https://linkedin.com/in/bhawesh-kumar-singh",
   twitter: "https://twitter.com/bhawesh0100",
-  resumeUrl: "https://customer-assets.emergentagent.com/job_3b98a4fd-e44d-40b1-b673-100e0df1f00e/artifacts/7ads0pkk_Bhawesh%20Resume.pdf"
+  resumeUrl: "https://customer-assets.emergentagent.com/job_3b98a4fd-e44d-40b1-b673-100e0df1f00e/artifacts/7ads0pkk_Bhawesh%20Resume.pdf",
+  profileImage: "https://customer-assets.emergentagent.com/job_3b98a4fd-e44d-40b1-b673-100e0df1f00e/artifacts/8tx391b3_WhatsApp%20Image%202026-01-23%20at%205.10.54%20PM.jpeg"
 };
 
 export const aboutMe = {
