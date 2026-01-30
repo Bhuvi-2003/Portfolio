@@ -16,18 +16,15 @@ const AboutSection = () => {
           </div>
 
           <div className="grid md:grid-cols-2 gap-12 items-center">
-            {/* Left: Image Placeholder */}
+            {/* Left: Profile Image */}
             <div className="order-2 md:order-1">
               <div className="relative">
                 <div className="w-full aspect-square bg-gradient-to-br from-blue-900/30 to-cyan-900/30 rounded-2xl overflow-hidden shadow-xl border border-blue-500/30 glow-on-hover shine-effect">
-                  <div className="w-full h-full flex items-center justify-center">
-                    <div className="text-center">
-                      <div className="w-32 h-32 bg-gradient-to-br from-blue-600 to-cyan-600 rounded-full mx-auto mb-4 flex items-center justify-center text-white text-5xl font-bold shadow-lg shadow-blue-500/50">
-                        {personalInfo.name.split(' ').map(word => word[0]).join('')}
-                      </div>
-                      <p className="text-slate-400 text-sm">Profile Image Placeholder</p>
-                    </div>
-                  </div>
+                  <img 
+                    src={personalInfo.profileImage} 
+                    alt={personalInfo.name}
+                    className="w-full h-full object-cover"
+                  />
                 </div>
                 {/* Decorative element */}
                 <div className="absolute -bottom-6 -right-6 w-40 h-40 bg-gradient-to-br from-blue-600 to-cyan-600 rounded-2xl -z-10 blur-xl opacity-50"></div>
