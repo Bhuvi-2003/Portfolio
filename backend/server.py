@@ -73,6 +73,10 @@ async def get_status_checks():
 # Include the router in the main app
 app.include_router(api_router)
 
+# Import and include contact routes
+from routes.contact import router as contact_router
+app.include_router(contact_router)
+
 app.add_middleware(
     CORSMiddleware,
     allow_credentials=True,
