@@ -15,13 +15,19 @@ export const personalInfo = {
 };
 
 export const aboutMe = {
-  description: "I'm a software engineer who loves solving complex problems and building robust systems. My expertise spans across backend development with Python and Node.js, full-stack web applications using React and FastAPI, and DevOps practices for seamless deployment and monitoring. I also have a strong background in data analysis, helping teams make data-driven decisions through insightful visualizations and predictive models.",
+  description: "I'm a software engineering graduate with hands-on experience in full-stack development, algorithms, and responsive web design. My expertise spans across backend development with Java and Spring Boot, full-stack web applications, and building scalable solutions. I'm passionate about solving real-world problems through clean, efficient code and delivering exceptional user experiences.",
   highlights: [
-    "5+ years of professional software development experience",
-    "Led migration of monolithic applications to microservices architecture",
-    "Reduced infrastructure costs by 40% through cloud optimization",
-    "Built data pipelines processing 10M+ records daily"
-  ]
+    "Bachelor of Engineering in Computer Science (CGPA: 8.19/10)",
+    "Experience in full-stack development with Spring Boot and React",
+    "Developed scalable web applications and REST APIs",
+    "Strong foundation in Data Structures and Algorithms"
+  ],
+  education: {
+    degree: "Bachelor of Engineering",
+    institution: "Bangalore Technological Institute",
+    duration: "2021 - 2025",
+    cgpa: "8.19/10"
+  }
 };
 
 export const skills = {
