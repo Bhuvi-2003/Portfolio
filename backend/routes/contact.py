@@ -6,19 +6,20 @@ from models.contact import (
     ContactSubmissionResponse,
     ContactListResponse
 )
-from motor.motor_asyncio import AsyncIOMotorClient
-import os
 from typing import Optional
 import logging
 
 logger = logging.getLogger(__name__)
 
-# MongoDB connection
-mongo_url = os.environ['MONGO_URL']
-client = AsyncIOMotorClient(mongo_url)
-db = client[os.environ['DB_NAME']]
-
 router = APIRouter(prefix="/api", tags=["contact"])
+
+# Database will be injected from main server
+_db = None
+
+def set_db(database):
+    """Set the database instance"""
+    global _db
+    _db = database
 
 
 @router.post("/contact", response_model=ContactSubmissionResponse)
@@ -38,7 +39,7 @@ async def submit_contact_form(contact: ContactSubmissionCreate, request: Request
         contact_submission = ContactSubmission(**contact_data, ip_address=client_ip)
         
         # Insert into database
-        result = await db.contacts.insert_one(contact_submission.dict())
+        result = await _db.contacts.insert_one(contact_submission.dict())
         
         if result.inserted_id:
             logger.info(f"Contact form submitted: {contact_submission.email} - {contact_submission.subject}")
@@ -84,10 +85,10 @@ async def get_contact_submissions(
             query["status"] = status
         
         # Get total count
-        total = await db.contacts.count_documents(query)
+        total = await _db.contacts.count_documents(query)
         
         # Get paginated results, sorted by timestamp (newest first)
-        cursor = db.contacts.find(query).sort("timestamp", -1).skip(skip).limit(limit)
+        cursor = _db.contacts.find(query).sort("timestamp", -1).skip(skip).limit(limit)
         contacts = await cursor.to_list(length=limit)
         
         # Convert to Pydantic models
@@ -117,7 +118,7 @@ async def update_contact_status(contact_id: str, update: ContactStatusUpdate):
     """
     try:
         # Update the contact status
-        result = await db.contacts.update_one(
+        result = await _db.contacts.update_one(
             {"id": contact_id},
             {"$set": {"status": update.status}}
         )
@@ -126,7 +127,7 @@ async def update_contact_status(contact_id: str, update: ContactStatusUpdate):
             raise HTTPException(status_code=404, detail="Contact not found")
         
         # Fetch updated contact
-        updated_contact = await db.contacts.find_one({"id": contact_id})
+        updated_contact = await _db.contacts.find_one({"id": contact_id})
         
         if updated_contact:
             return ContactSubmissionResponse(
@@ -153,7 +154,7 @@ async def get_contact_by_id(contact_id: str):
     Get a specific contact submission by ID (Admin endpoint).
     """
     try:
-        contact = await db.contacts.find_one({"id": contact_id})
+        contact = await _db.contacts.find_one({"id": contact_id})
         
         if not contact:
             raise HTTPException(status_code=404, detail="Contact not found")
