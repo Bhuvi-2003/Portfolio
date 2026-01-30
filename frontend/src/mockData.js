@@ -1,17 +1,17 @@
-// Mock data for portfolio - Replace with your actual content later
+// Portfolio data for Bhawesh Kumar Singh
 
 export const personalInfo = {
-  name: "Alex Morgan",
-  title: "Software Engineer",
-  tagline: "Backend Developer | Full-Stack Engineer | DevOps Enthusiast | Data Analyst",
-  bio: "Passionate software engineer with 5+ years of experience building scalable backend systems, full-stack applications, and data-driven solutions. Specialized in cloud infrastructure, microservices architecture, and turning complex data into actionable insights.",
-  location: "San Francisco, CA",
-  email: "alex.morgan@example.com",
-  phone: "+1 (555) 123-4567",
-  github: "https://github.com/alexmorgan",
-  linkedin: "https://linkedin.com/in/alexmorgan",
-  twitter: "https://twitter.com/alexmorgan",
-  resumeUrl: "/path-to-your-resume.pdf" // Update this with your actual resume path
+  name: "Bhawesh Kumar Singh",
+  title: "Software Developer",
+  tagline: "Full-Stack Developer | Backend Engineer | Java & Spring Boot Specialist",
+  bio: "Software engineering graduate with hands-on experience in full-stack development, algorithms, and responsive web design. Adept at building scalable applications and solving real-world problems through clean, efficient code.",
+  location: "Bengaluru, India",
+  email: "bhawesh0100@gmail.com",
+  phone: "+91 8252122567",
+  github: "https://github.com/bhawesh0100",
+  linkedin: "https://linkedin.com/in/bhawesh-kumar-singh",
+  twitter: "https://twitter.com/bhawesh0100",
+  resumeUrl: "https://customer-assets.emergentagent.com/job_3b98a4fd-e44d-40b1-b673-100e0df1f00e/artifacts/7ads0pkk_Bhawesh%20Resume.pdf"
 };
 
 export const aboutMe = {
