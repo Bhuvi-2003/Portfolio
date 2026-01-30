@@ -74,7 +74,8 @@ async def get_status_checks():
 app.include_router(api_router)
 
 # Import and include contact routes
-from routes.contact import router as contact_router
+from routes.contact import router as contact_router, set_db
+set_db(db)  # Inject database instance
 app.include_router(contact_router)
 
 app.add_middleware(
