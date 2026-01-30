@@ -32,54 +32,42 @@ export const aboutMe = {
 
 export const skills = {
   "Backend Development": [
-    "Python",
-    "Node.js",
-    "FastAPI",
-    "Express.js",
-    "Django",
-    "PostgreSQL",
-    "MongoDB",
-    "Redis",
-    "GraphQL",
-    "REST APIs"
+    "Java",
+    "Spring Boot",
+    "REST API",
+    "Servlets",
+    "JSP"
   ],
   "Frontend Development": [
     "React",
+    "HTML",
+    "CSS",
     "JavaScript",
-    "TypeScript",
-    "HTML/CSS",
-    "Tailwind CSS",
-    "Next.js",
-    "Redux"
+    "Responsive Design"
   ],
-  "DevOps & Cloud": [
-    "Docker",
-    "Kubernetes",
-    "AWS",
-    "Azure",
-    "CI/CD",
-    "Jenkins",
-    "GitHub Actions",
-    "Terraform",
-    "Nginx"
-  ],
-  "Data Analysis": [
-    "Pandas",
-    "NumPy",
+  "Databases": [
+    "MySQL",
     "SQL",
-    "Data Visualization",
-    "Jupyter",
-    "Machine Learning",
-    "Power BI",
-    "Tableau"
+    "XAMPP"
   ],
-  "Tools & Others": [
+  "Programming Languages": [
+    "Java",
+    "Python",
+    "PHP"
+  ],
+  "Tools & Technologies": [
     "Git",
-    "Linux",
-    "Agile/Scrum",
-    "Microservices",
-    "System Design",
-    "API Design"
+    "GitHub",
+    "GIS Tools",
+    "Project Management",
+    "Quality Assurance"
+  ],
+  "Core Competencies": [
+    "Data Structures",
+    "Algorithms",
+    "Full-Stack Development",
+    "Web Development",
+    "Geospatial Analysis"
   ]
 };
 
