@@ -154,50 +154,34 @@ export const experience = [
 export const certifications = [
   {
     id: 1,
-    name: "AWS Certified Solutions Architect - Professional",
-    issuer: "Amazon Web Services",
+    name: "Java with Data Structures & Algorithms",
+    issuer: "Coding Ninjas",
     date: "2023",
-    credentialId: "AWS-PSA-12345",
-    icon: "Cloud"
-  },
-  {
-    id: 2,
-    name: "Certified Kubernetes Administrator (CKA)",
-    issuer: "Cloud Native Computing Foundation",
-    date: "2023",
-    credentialId: "CKA-67890",
-    icon: "Container"
-  },
-  {
-    id: 3,
-    name: "MongoDB Certified Developer",
-    issuer: "MongoDB University",
-    date: "2022",
-    credentialId: "MONGO-DEV-11223",
-    icon: "Database"
-  },
-  {
-    id: 4,
-    name: "Professional Scrum Master I (PSM I)",
-    issuer: "Scrum.org",
-    date: "2022",
-    credentialId: "PSM-44556",
+    credentialId: "CN-JAVA-DSA-2023",
     icon: "Award"
   },
   {
-    id: 5,
-    name: "Python for Data Science",
-    issuer: "IBM",
-    date: "2021",
-    credentialId: "IBM-DS-78901",
-    icon: "BarChart"
+    id: 2,
+    name: "AWS Solutions Architecture",
+    issuer: "Forage",
+    date: "2025",
+    credentialId: "FORAGE-AWS-2025",
+    icon: "Cloud"
   },
   {
-    id: 6,
-    name: "Docker Certified Associate",
-    issuer: "Docker Inc.",
-    date: "2021",
-    credentialId: "DCA-23456",
+    id: 3,
+    name: "Full Stack Developer Bootcamp",
+    issuer: "GeeksforGeeks",
+    date: "2025",
+    credentialId: "GFG-FSD-2025",
     icon: "Package"
+  },
+  {
+    id: 4,
+    name: "Bachelor of Engineering",
+    issuer: "Bangalore Technological Institute",
+    date: "2021 - 2025",
+    credentialId: "CGPA: 8.19/10",
+    icon: "Award"
   }
 ];
