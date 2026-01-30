@@ -35,7 +35,7 @@ const Header = () => {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? 'bg-white/95 backdrop-blur-sm shadow-md' : 'bg-transparent'
+        isScrolled ? 'bg-slate-900/95 backdrop-blur-md shadow-lg shadow-blue-500/20 border-b border-slate-800' : 'bg-transparent'
       }`}
     >
       <div className="container mx-auto px-6">
@@ -43,7 +43,7 @@ const Header = () => {
           {/* Logo */}
           <button
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            className="text-2xl font-bold text-slate-900 hover:text-blue-600 transition-colors"
+            className="text-2xl font-bold text-white hover:text-blue-400 transition-all duration-300 hover:scale-110 text-glow"
           >
             {personalInfo.name.split(' ').map(word => word[0]).join('')}
           </button>
@@ -54,13 +54,14 @@ const Header = () => {
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
-                className="text-slate-700 hover:text-blue-600 transition-colors font-medium"
+                className="text-slate-300 hover:text-blue-400 transition-all duration-300 font-medium relative group"
               >
                 {item.label}
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-400 transition-all duration-300 group-hover:w-full"></span>
               </button>
             ))}
             <a href={personalInfo.resumeUrl} download>
-              <Button className="bg-blue-600 hover:bg-blue-700 text-white">
+              <Button className="bg-blue-600 hover:bg-blue-500 text-white ripple-effect button-press glow-on-hover border border-blue-500">
                 Resume
               </Button>
             </a>
@@ -68,7 +69,7 @@ const Header = () => {
 
           {/* Mobile Menu Button */}
           <button
-            className="md:hidden text-slate-900"
+            className="md:hidden text-white hover:text-blue-400 transition-colors"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
             {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
@@ -77,20 +78,20 @@ const Header = () => {
 
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
-          <div className="md:hidden py-4 bg-white border-t">
+          <div className="md:hidden py-4 bg-slate-900/95 backdrop-blur-md border-t border-slate-800">
             <nav className="flex flex-col space-y-4">
               {navItems.map((item) => (
                 <button
                   key={item.id}
                   onClick={() => scrollToSection(item.id)}
-                  className="text-slate-700 hover:text-blue-600 transition-colors font-medium text-left px-4 py-2"
+                  className="text-slate-300 hover:text-blue-400 transition-colors font-medium text-left px-4 py-2"
                 >
                   {item.label}
                 </button>
               ))}
               <div className="px-4">
                 <a href={personalInfo.resumeUrl} download className="block">
-                  <Button className="w-full bg-blue-600 hover:bg-blue-700 text-white">
+                  <Button className="w-full bg-blue-600 hover:bg-blue-500 text-white ripple-effect button-press glow-on-hover">
                     Resume
                   </Button>
                 </a>
