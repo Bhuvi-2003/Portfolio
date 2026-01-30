@@ -74,53 +74,35 @@ export const skills = {
 export const projects = [
   {
     id: 1,
-    title: "E-Commerce Platform",
-    description: "Built a scalable e-commerce platform handling 100K+ daily users with microservices architecture. Implemented payment processing, inventory management, and real-time analytics.",
-    technologies: ["Python", "FastAPI", "React", "PostgreSQL", "Redis", "Docker", "AWS"],
-    github: "https://github.com/alexmorgan/ecommerce-platform",
-    live: "https://demo-ecommerce.com",
-    image: "https://images.unsplash.com/photo-1557821552-17105176677c?w=800&h=500&fit=crop"
+    title: "Doctor-Patient Portal",
+    description: "Developed a comprehensive Doctor-Patient Portal using Java, JSP, Servlets, and MySQL to manage users and appointments efficiently. Implemented secure login authentication and role-based access control for admins, doctors, and patients, ensuring data privacy and seamless user experience.",
+    technologies: ["Java", "JSP", "Servlets", "MySQL", "Authentication", "Role-Based Access"],
+    github: "https://github.com/bhawesh0100/doctor-patient-portal",
+    image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=500&fit=crop"
   },
   {
     id: 2,
-    title: "Real-Time Analytics Dashboard",
-    description: "Developed a real-time analytics dashboard for monitoring application metrics and user behavior. Processes 10M+ events daily with sub-second latency.",
-    technologies: ["Node.js", "React", "MongoDB", "WebSocket", "D3.js", "Kubernetes"],
-    github: "https://github.com/alexmorgan/analytics-dashboard",
-    live: "https://analytics-demo.com",
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=500&fit=crop"
+    title: "Client Management System",
+    description: "Designed and programmed a Client Management System using XAMPP, HTML, CSS, and PHP, enabling efficient client data management. Implemented secure authentication, CRUD operations, and responsive UI, enhancing usability and accessibility for business operations.",
+    technologies: ["PHP", "HTML", "CSS", "XAMPP", "MySQL", "CRUD Operations"],
+    github: "https://github.com/bhawesh0100/client-management-system",
+    image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&h=500&fit=crop"
   },
   {
     id: 3,
-    title: "DevOps Automation Suite",
-    description: "Created a comprehensive DevOps automation suite for CI/CD pipelines, infrastructure provisioning, and monitoring. Reduced deployment time by 70%.",
-    technologies: ["Python", "Terraform", "Jenkins", "Docker", "Kubernetes", "AWS"],
-    github: "https://github.com/alexmorgan/devops-suite",
-    image: "https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=800&h=500&fit=crop"
+    title: "Web Application with Spring Boot & React",
+    description: "Built scalable web applications using Spring Boot for backend REST APIs and React for frontend interfaces. Improved user experience and application performance through effective front-end implementation and optimized API design.",
+    technologies: ["Spring Boot", "React", "REST API", "Java", "JavaScript"],
+    github: "https://github.com/bhawesh0100/springboot-react-app",
+    image: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&h=500&fit=crop"
   },
   {
     id: 4,
-    title: "Customer Insights Platform",
-    description: "Built a data analysis platform for customer behavior insights using machine learning. Helped increase customer retention by 25% through predictive analytics.",
-    technologies: ["Python", "Pandas", "FastAPI", "PostgreSQL", "Machine Learning", "React"],
-    github: "https://github.com/alexmorgan/customer-insights",
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=500&fit=crop"
-  },
-  {
-    id: 5,
-    title: "Microservices API Gateway",
-    description: "Designed and implemented an API gateway for microservices architecture with rate limiting, authentication, and service discovery.",
-    technologies: ["Node.js", "Express", "Redis", "Docker", "Nginx", "JWT"],
-    github: "https://github.com/alexmorgan/api-gateway",
-    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=500&fit=crop"
-  },
-  {
-    id: 6,
-    title: "Data Pipeline Framework",
-    description: "Developed a reusable data pipeline framework for ETL operations, data validation, and transformation with support for multiple data sources.",
-    technologies: ["Python", "Apache Airflow", "PostgreSQL", "S3", "Pandas"],
-    github: "https://github.com/alexmorgan/data-pipeline",
-    image: "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=800&h=500&fit=crop"
+    title: "Responsive Web Applications",
+    description: "Created and deployed multiple responsive web applications using modern frameworks for smooth user experience. Linked frontend interfaces with backend systems to ensure full functionality and coordinated with teams to align design and development efforts.",
+    technologies: ["HTML", "CSS", "JavaScript", "Responsive Design", "Modern Frameworks"],
+    github: "https://github.com/bhawesh0100/responsive-web-apps",
+    image: "https://images.unsplash.com/photo-1547658719-da2b51169166?w=800&h=500&fit=crop"
   }
 ];
 
