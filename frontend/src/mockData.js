@@ -1,0 +1,224 @@
+// Mock data for portfolio - Replace with your actual content later
+
+export const personalInfo = {
+  name: "Alex Morgan",
+  title: "Software Engineer",
+  tagline: "Backend Developer | Full-Stack Engineer | DevOps Enthusiast | Data Analyst",
+  bio: "Passionate software engineer with 5+ years of experience building scalable backend systems, full-stack applications, and data-driven solutions. Specialized in cloud infrastructure, microservices architecture, and turning complex data into actionable insights.",
+  location: "San Francisco, CA",
+  email: "alex.morgan@example.com",
+  phone: "+1 (555) 123-4567",
+  github: "https://github.com/alexmorgan",
+  linkedin: "https://linkedin.com/in/alexmorgan",
+  twitter: "https://twitter.com/alexmorgan",
+  resumeUrl: "/path-to-your-resume.pdf" // Update this with your actual resume path
+};
+
+export const aboutMe = {
+  description: "I'm a software engineer who loves solving complex problems and building robust systems. My expertise spans across backend development with Python and Node.js, full-stack web applications using React and FastAPI, and DevOps practices for seamless deployment and monitoring. I also have a strong background in data analysis, helping teams make data-driven decisions through insightful visualizations and predictive models.",
+  highlights: [
+    "5+ years of professional software development experience",
+    "Led migration of monolithic applications to microservices architecture",
+    "Reduced infrastructure costs by 40% through cloud optimization",
+    "Built data pipelines processing 10M+ records daily"
+  ]
+};
+
+export const skills = {
+  "Backend Development": [
+    "Python",
+    "Node.js",
+    "FastAPI",
+    "Express.js",
+    "Django",
+    "PostgreSQL",
+    "MongoDB",
+    "Redis",
+    "GraphQL",
+    "REST APIs"
+  ],
+  "Frontend Development": [
+    "React",
+    "JavaScript",
+    "TypeScript",
+    "HTML/CSS",
+    "Tailwind CSS",
+    "Next.js",
+    "Redux"
+  ],
+  "DevOps & Cloud": [
+    "Docker",
+    "Kubernetes",
+    "AWS",
+    "Azure",
+    "CI/CD",
+    "Jenkins",
+    "GitHub Actions",
+    "Terraform",
+    "Nginx"
+  ],
+  "Data Analysis": [
+    "Pandas",
+    "NumPy",
+    "SQL",
+    "Data Visualization",
+    "Jupyter",
+    "Machine Learning",
+    "Power BI",
+    "Tableau"
+  ],
+  "Tools & Others": [
+    "Git",
+    "Linux",
+    "Agile/Scrum",
+    "Microservices",
+    "System Design",
+    "API Design"
+  ]
+};
+
+export const projects = [
+  {
+    id: 1,
+    title: "E-Commerce Platform",
+    description: "Built a scalable e-commerce platform handling 100K+ daily users with microservices architecture. Implemented payment processing, inventory management, and real-time analytics.",
+    technologies: ["Python", "FastAPI", "React", "PostgreSQL", "Redis", "Docker", "AWS"],
+    github: "https://github.com/alexmorgan/ecommerce-platform",
+    live: "https://demo-ecommerce.com",
+    image: "https://images.unsplash.com/photo-1557821552-17105176677c?w=800&h=500&fit=crop"
+  },
+  {
+    id: 2,
+    title: "Real-Time Analytics Dashboard",
+    description: "Developed a real-time analytics dashboard for monitoring application metrics and user behavior. Processes 10M+ events daily with sub-second latency.",
+    technologies: ["Node.js", "React", "MongoDB", "WebSocket", "D3.js", "Kubernetes"],
+    github: "https://github.com/alexmorgan/analytics-dashboard",
+    live: "https://analytics-demo.com",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=500&fit=crop"
+  },
+  {
+    id: 3,
+    title: "DevOps Automation Suite",
+    description: "Created a comprehensive DevOps automation suite for CI/CD pipelines, infrastructure provisioning, and monitoring. Reduced deployment time by 70%.",
+    technologies: ["Python", "Terraform", "Jenkins", "Docker", "Kubernetes", "AWS"],
+    github: "https://github.com/alexmorgan/devops-suite",
+    image: "https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=800&h=500&fit=crop"
+  },
+  {
+    id: 4,
+    title: "Customer Insights Platform",
+    description: "Built a data analysis platform for customer behavior insights using machine learning. Helped increase customer retention by 25% through predictive analytics.",
+    technologies: ["Python", "Pandas", "FastAPI", "PostgreSQL", "Machine Learning", "React"],
+    github: "https://github.com/alexmorgan/customer-insights",
+    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=500&fit=crop"
+  },
+  {
+    id: 5,
+    title: "Microservices API Gateway",
+    description: "Designed and implemented an API gateway for microservices architecture with rate limiting, authentication, and service discovery.",
+    technologies: ["Node.js", "Express", "Redis", "Docker", "Nginx", "JWT"],
+    github: "https://github.com/alexmorgan/api-gateway",
+    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=500&fit=crop"
+  },
+  {
+    id: 6,
+    title: "Data Pipeline Framework",
+    description: "Developed a reusable data pipeline framework for ETL operations, data validation, and transformation with support for multiple data sources.",
+    technologies: ["Python", "Apache Airflow", "PostgreSQL", "S3", "Pandas"],
+    github: "https://github.com/alexmorgan/data-pipeline",
+    image: "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=800&h=500&fit=crop"
+  }
+];
+
+export const experience = [
+  {
+    id: 1,
+    company: "TechCorp Solutions",
+    position: "Senior Software Engineer",
+    duration: "Jan 2022 - Present",
+    location: "San Francisco, CA",
+    description: "Leading backend development for enterprise SaaS platform serving 500K+ users. Architected microservices migration and implemented DevOps best practices.",
+    achievements: [
+      "Led team of 5 engineers in migrating monolithic application to microservices",
+      "Reduced API response time by 60% through optimization and caching strategies",
+      "Implemented CI/CD pipeline reducing deployment time from hours to minutes"
+    ]
+  },
+  {
+    id: 2,
+    company: "DataFlow Inc.",
+    position: "Full-Stack Developer",
+    duration: "Mar 2020 - Dec 2021",
+    location: "Remote",
+    description: "Developed full-stack applications and data analysis tools for financial services clients. Built scalable APIs and interactive dashboards.",
+    achievements: [
+      "Built real-time analytics dashboard processing 10M+ daily transactions",
+      "Developed automated data pipeline reducing manual work by 80%",
+      "Improved application performance by 45% through code optimization"
+    ]
+  },
+  {
+    id: 3,
+    company: "StartupXYZ",
+    position: "Backend Developer",
+    duration: "Jun 2018 - Feb 2020",
+    location: "New York, NY",
+    description: "Built backend infrastructure for mobile application startup. Implemented REST APIs, database design, and AWS cloud deployment.",
+    achievements: [
+      "Designed and implemented scalable REST API serving 50K+ daily active users",
+      "Set up AWS infrastructure with auto-scaling and load balancing",
+      "Reduced infrastructure costs by 35% through resource optimization"
+    ]
+  }
+];
+
+export const certifications = [
+  {
+    id: 1,
+    name: "AWS Certified Solutions Architect - Professional",
+    issuer: "Amazon Web Services",
+    date: "2023",
+    credentialId: "AWS-PSA-12345",
+    icon: "Cloud"
+  },
+  {
+    id: 2,
+    name: "Certified Kubernetes Administrator (CKA)",
+    issuer: "Cloud Native Computing Foundation",
+    date: "2023",
+    credentialId: "CKA-67890",
+    icon: "Container"
+  },
+  {
+    id: 3,
+    name: "MongoDB Certified Developer",
+    issuer: "MongoDB University",
+    date: "2022",
+    credentialId: "MONGO-DEV-11223",
+    icon: "Database"
+  },
+  {
+    id: 4,
+    name: "Professional Scrum Master I (PSM I)",
+    issuer: "Scrum.org",
+    date: "2022",
+    credentialId: "PSM-44556",
+    icon: "Award"
+  },
+  {
+    id: 5,
+    name: "Python for Data Science",
+    issuer: "IBM",
+    date: "2021",
+    credentialId: "IBM-DS-78901",
+    icon: "BarChart"
+  },
+  {
+    id: 6,
+    name: "Docker Certified Associate",
+    issuer: "Docker Inc.",
+    date: "2021",
+    credentialId: "DCA-23456",
+    icon: "Package"
+  }
+];
