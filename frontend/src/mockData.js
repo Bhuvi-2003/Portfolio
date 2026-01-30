@@ -109,41 +109,44 @@ export const projects = [
 export const experience = [
   {
     id: 1,
-    company: "TechCorp Solutions",
-    position: "Senior Software Engineer",
-    duration: "Jan 2022 - Present",
-    location: "San Francisco, CA",
-    description: "Leading backend development for enterprise SaaS platform serving 500K+ users. Architected microservices migration and implemented DevOps best practices.",
+    company: "AIROBOSOFT Products and Services",
+    position: "Intern Software Engineer",
+    duration: "Feb 2025 - May 2025",
+    location: "Bengaluru, India",
+    description: "Worked on designing and developing scalable web applications using cutting-edge technologies, focusing on backend development with Spring Boot and frontend with React.",
     achievements: [
-      "Led team of 5 engineers in migrating monolithic application to microservices",
-      "Reduced API response time by 60% through optimization and caching strategies",
-      "Implemented CI/CD pipeline reducing deployment time from hours to minutes"
+      "Designed and developed scalable web applications using Spring Boot for backend",
+      "Built responsive frontend interfaces using React framework",
+      "Improved user experience and application performance through effective REST API implementation",
+      "Collaborated with cross-functional teams to deliver high-quality software solutions"
     ]
   },
   {
     id: 2,
-    company: "DataFlow Inc.",
-    position: "Full-Stack Developer",
-    duration: "Mar 2020 - Dec 2021",
-    location: "Remote",
-    description: "Developed full-stack applications and data analysis tools for financial services clients. Built scalable APIs and interactive dashboards.",
+    company: "SSN Infotech Solutions",
+    position: "QGIS Analyst, QA Intern",
+    duration: "Nov 2024 - Jan 2025",
+    location: "Bengaluru, India",
+    description: "Analyzed geospatial data and performed quality assurance to ensure product reliability and accuracy for client projects.",
     achievements: [
-      "Built real-time analytics dashboard processing 10M+ daily transactions",
-      "Developed automated data pipeline reducing manual work by 80%",
-      "Improved application performance by 45% through code optimization"
+      "Analyzed geospatial data using GIS tools to provide accurate visual insights",
+      "Delivered data-driven recommendations for client projects",
+      "Assisted in quality assurance processes to enhance product reliability",
+      "Improved testing procedures resulting in higher product performance"
     ]
   },
   {
     id: 3,
-    company: "StartupXYZ",
-    position: "Backend Developer",
-    duration: "Jun 2018 - Feb 2020",
-    location: "New York, NY",
-    description: "Built backend infrastructure for mobile application startup. Implemented REST APIs, database design, and AWS cloud deployment.",
+    company: "Dotch Endeavour Pvt. Ltd.",
+    position: "Full Stack Development Intern",
+    duration: "Oct 2023 - Nov 2023",
+    location: "Bengaluru, India",
+    description: "Developed and deployed responsive web applications using modern frameworks while ensuring seamless integration between frontend and backend systems.",
     achievements: [
-      "Designed and implemented scalable REST API serving 50K+ daily active users",
-      "Set up AWS infrastructure with auto-scaling and load balancing",
-      "Reduced infrastructure costs by 35% through resource optimization"
+      "Created and deployed responsive web apps using modern frameworks",
+      "Linked frontend interfaces with backend systems to ensure full functionality",
+      "Coordinated with different teams to align design and development efforts",
+      "Delivered projects on time with high code quality standards"
     ]
   }
 ];
